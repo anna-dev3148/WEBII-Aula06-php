@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Receitas</title>
+</head>
+<body>
+    <h2>Cadastrar Nova Receita</h2>
+    <form action="salva_receita.php" method="POST" enctype="multipart/form-data">
+        <label for="">Nome da receita:</label><br>
+        <input type="text" name="nome" required><br><br>
+
+        <label for="">Ingredientes:</label><br>
+        <textarea name="ingredientes" rows="5" cols="40" required></textarea><br><br>
+
+        <label for="">Modo de preparo:</label><br>
+        <textarea name="preparo" rows="5" cols="40" required></textarea><br><br>
+
+        <label for="">Foto:</label><br>
+        <input type="file" name="foto" required><br><br>
+
+        <input type="submit" value="Salvar Receita">
+    </form>
+    <br>
+    <a href="mostra_receitas.php">Ver receitas cadastradas</a>
+</body>
+</html>
